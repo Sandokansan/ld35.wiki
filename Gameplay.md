@@ -1,10 +1,13 @@
 ### Puzzle mechanics
 - lasers
-- wind
+- wind/fans
 - gravity
 - cart
+- turn cog wheels
+- stand on button
+- lifts
 
-### Shapes?
+### Shapes
 - square
 - triangle
 - cog wheel
